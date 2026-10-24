@@ -1,0 +1,23 @@
+{
+  "name": "audienti-methodology",
+  "version": "0.1.0",
+  "description": "Plan experiments and learn from prospect conversations using the Audienti methodology.",
+  "author": {
+    "name": "Audienti"
+  },
+  "homepage": "https://github.com/audienti/audienti-methodology",
+  "repository": "https://github.com/audienti/audienti-methodology",
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Audienti methodology",
+    "shortDescription": "Plan experiments and learn from prospect conversations using the Audienti methodology.",
+    "developerName": "Audienti",
+    "category": "Sales",
+    "capabilities": [
+      "Read"
+    ],
+    "defaultPrompt": [
+      "Help me define an experiment using the Audienti methodology."
+    ]
+  }
+}
