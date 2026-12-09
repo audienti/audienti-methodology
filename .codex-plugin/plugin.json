@@ -1,7 +1,7 @@
 {
   "name": "audienti-methodology",
-  "version": "0.1.0",
-  "description": "Plan experiments and learn from prospect conversations using the Audienti methodology.",
+  "version": "0.2.0",
+  "description": "Plan Audienti campaigns as disciplined GTM experiments and learn from informant, champion and buyer conversations.",
   "author": {
     "name": "Audienti"
   },
@@ -10,14 +10,14 @@
   "skills": "./skills/",
   "interface": {
     "displayName": "Audienti methodology",
-    "shortDescription": "Plan experiments and learn from prospect conversations using the Audienti methodology.",
+    "shortDescription": "Plan Audienti campaigns as disciplined GTM experiments and learn from informant, champion and buyer conversations.",
     "developerName": "Audienti",
     "category": "Sales",
     "capabilities": [
       "Read"
     ],
     "defaultPrompt": [
-      "Help me define an experiment using the Audienti methodology."
+      "Help me define a campaign using the Audienti methodology."
     ]
   }
 }

@@ -1,10 +1,18 @@
 {
   "name": "audienti-methodology",
-  "version": "0.1.0",
-  "description": "Plan experiments and learn from prospect conversations using the Audienti methodology.",
+  "version": "0.2.0",
+  "description": "Plan Audienti campaigns as disciplined GTM experiments and learn from informant, champion and buyer conversations.",
   "author": {
     "name": "Audienti"
   },
   "homepage": "https://github.com/audienti/audienti-methodology",
-  "repository": "https://github.com/audienti/audienti-methodology"
+  "repository": "https://github.com/audienti/audienti-methodology",
+  "keywords": [
+    "audienti",
+    "methodology",
+    "campaigns",
+    "gtm-experiments",
+    "informant-champion-buyer",
+    "gtm"
+  ]
 }
